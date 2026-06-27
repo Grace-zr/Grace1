@@ -1,0 +1,4 @@
+interface:
+  display_name: "Stock Event Timeline"
+  short_description: "Build A-share event timeline CSVs"
+  default_prompt: "Use $stock-event-timeline to build an events.csv for A-share stock visualization."
